@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Manage your tasks</title>
     <!-- <link rel="shortcut icon" href="favicon.ico" type="image/x-icon"> -->
+    <link rel="stylesheet" href="stylr.css">
     <link rel="icon" type="image/x-icon" href="https://cdn-icons-png.flaticon.com/128/5968/5968499.png">
 </head>
 <body>
@@ -14,26 +15,5 @@
      <!-- <input type="submit" name="" id="submit"> -->
     <h3>YOur Tasks</h3>
 </body>
-    <script>
-        document.querySelector('button').addEventListener("click",(e)=>{
-        // document.querySelector('#submit').addEventListener("click",(e)=>{
-            e.preventDefault();
-            let h2=document.createElement('h2');
-            let newelt=document.createTextNode(document.getElementById('create').value);
-            h2.appendChild(newelt);
-            document.body.appendChild(h2);
-            document.getElementById('create').value="";
-
-            let remove=document.createElement('button');
-            remove.id="remove";
-            remove.appendChild(document.createTextNode("Remove"));
-            document.body.append(remove);
-            remove.addEventListener("click",(e)=>{
-            remove.previousElementSibling.remove();
-            remove.remove();
-            // /\document.getElementById('remove').previousElementSibling.remove();
-        })
-        })
-           
-    </script>
+    <script src="script.js"></script>
 </html>

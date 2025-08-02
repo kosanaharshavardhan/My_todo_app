@@ -1,0 +1,87 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f0f4f7, #d9e2ec);
+    color: #333;
+    margin: 0;
+    padding: 2rem;
+    text-align: center;
+}
+
+h1, h3 {
+    margin-bottom: 1rem;
+}
+
+input[type="text"] {
+    padding: 0.6rem 1rem;
+    width: 300px;
+    border: 2px solid #8ca0b3;
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
+}
+
+input[type="text"]:focus {
+    border-color: #5b9bd5;
+    outline: none;
+    box-shadow: 0 0 10px rgba(91, 155, 213, 0.3);
+}
+
+button {
+    margin-left: 10px;
+    padding: 0.6rem 1.2rem;
+    background-color: #5b9bd5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #4179b2;
+    transform: scale(1.05);
+}
+
+/* Task Styling */
+h2 {
+    background-color: white;
+    margin: 1rem auto;
+    padding: 0.8rem 1.2rem;
+    border-radius: 8px;
+    width: fit-content;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInSlideUp 0.5s ease forwards;
+}
+
+/* Fade in animation for new tasks */
+@keyframes fadeInSlideUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Fade out animation for removed tasks */
+.remove-animate {
+    animation: fadeOut 0.4s ease forwards;
+}
+
+@keyframes fadeOut {
+    to {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+}
+
+/* Remove button style */
+#remove {
+    margin-top: 0.3rem;
+    background-color: #dc3545;
+}
+
+#remove:hover {
+    background-color: #c82333;
+}
